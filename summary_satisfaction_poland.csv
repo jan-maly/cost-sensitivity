@@ -1,0 +1,6 @@
+rule_label,num_instances,mean_avg_cost_sat,mean_pct_nonzero_sat
+greedy_cardinality,397,0.230946,86.697
+greedy_cost,397,0.347693,84.2326
+mes_cardinality,397,0.135511,78.2148
+mes_cost,397,0.17679,79.2309
+phragmen,397,0.222589,86.5967
