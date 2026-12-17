@@ -1,0 +1,16 @@
+rule;metric;N;mean;std;SE;t_stat;p_value;LCB_95;reject_H0_5pct;note
+modified_greed_card;mean_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_greed_card;median_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_greed_card;frac_projects_with_loss;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_greed_cost;mean_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_greed_cost;median_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_greed_cost;frac_projects_with_loss;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_card;mean_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_card;median_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_card;frac_projects_with_loss;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_cost;mean_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_cost;median_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_mes_cost;frac_projects_with_loss;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_sequential_phragmen;mean_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_sequential_phragmen;median_losses;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
+modified_sequential_phragmen;frac_projects_with_loss;397;0.0;0.0;0.0;-inf;1.0;0.0;False;zero variance
